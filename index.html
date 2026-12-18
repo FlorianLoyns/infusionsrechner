@@ -590,6 +590,11 @@ code#formula { color: var(--ink); }
 .conv-table tbody th { font-weight: 600; color: var(--ink); }
 .conv-table tbody tr:last-child th, .conv-table tbody tr:last-child td { border-bottom: 0; }
 .conv .conv-note { font-size: 13px; color: var(--muted); }
+
+/* Hinweis als Karte mit Überschrift (Hausstandard) */
+.note-card { display: block; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; text-align: left; }
+.note-title { margin: 0 0 4px; font-size: 14px; font-weight: 700; color: var(--ink); line-height: 1.35; }
+.note-body { font-size: 13px; line-height: 1.55; color: var(--body); margin: 0; }
 </style>
 <script type="application/ld+json">
 {
@@ -771,10 +776,8 @@ code#formula { color: var(--ink); }
   </div>
   <!-- Praxis-Hinweis -->
   <div class="note-card">
-    <div class="note-icon">i</div>
-    <div class="note-body">
-      <strong>Zum Lernen, nicht für die Station.</strong> Die Tropfenrate ist ein Richtwert: Die Tropfengröße hängt von der Lösung, der Temperatur und der Geschwindigkeit ab, deshalb am Bett nachzählen und kontrollieren. Im Dienst gelten die ärztliche Anordnung und der Standard der Station. Hochwirksame Medikamente laufen über eine Pumpe. Formel und Tropfenfaktor nach I care Pflege (Thieme 2025), S. 693.
-    </div>
+    <p class="note-title">Zum Lernen, nicht für die Station</p>
+    <p class="note-body">Die Tropfenrate ist ein Richtwert: Die Tropfengröße hängt von der Lösung, der Temperatur und der Geschwindigkeit ab, deshalb am Bett nachzählen und kontrollieren. Im Dienst gelten die ärztliche Anordnung und der Standard der Station. Hochwirksame Medikamente laufen über eine Pumpe. Formel und Tropfenfaktor nach I care Pflege (Thieme 2025), S. 693.</p>
   </div>
   <!-- Footer -->
   <div class="footer">
