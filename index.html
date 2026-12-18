@@ -579,6 +579,17 @@ input[type="range"] { height: 44px; border-radius: 0; background: linear-gradien
 code#formula { color: var(--ink); }
 :focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .bag-fill { transition: none; } }
+/* Umrechnung Tropfen und Milliliter */
+.conv h2 { margin: 0 0 8px; font-size: 16px; color: var(--ink); letter-spacing: -.01em; }
+.conv p { margin: 0 0 10px; font-size: 14px; line-height: 1.55; color: var(--body, var(--ink)); }
+.conv p:last-child { margin-bottom: 0; }
+.conv strong { color: var(--ink); font-weight: 600; }
+.conv-table { width: 100%; border-collapse: collapse; margin: 0 0 10px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.conv-table th, .conv-table td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--border); color: var(--body, var(--ink)); font-weight: 400; }
+.conv-table thead th { font-size: 12px; font-weight: 600; color: var(--muted); }
+.conv-table tbody th { font-weight: 600; color: var(--ink); }
+.conv-table tbody tr:last-child th, .conv-table tbody tr:last-child td { border-bottom: 0; }
+.conv .conv-note { font-size: 13px; color: var(--muted); }
 </style>
 <script type="application/ld+json">
 {
@@ -733,6 +744,25 @@ code#formula { color: var(--ink); }
       <p><code id="formula"></code></p>
     </div>
   </details>
+
+  <!-- Tropfen und Milliliter -->
+  <section class="card conv" aria-labelledby="conv-title">
+    <h2 id="conv-title">Tropfen in Milliliter umrechnen</h2>
+    <p>Wie viele Tropfen sind 1 ml? Das hängt vom Infusionssystem ab. Beim üblichen Makrotropf-System ergeben <strong>20 Tropfen 1 ml</strong>, beim Mikrotropf-System 60 Tropfen.</p>
+    <table class="conv-table">
+      <thead><tr><th scope="col">Milliliter</th><th scope="col">Makrotropf</th><th scope="col">Mikrotropf</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">1 ml</th><td>20 Tropfen</td><td>60 Tropfen</td></tr>
+        <tr><th scope="row">2 ml</th><td>40 Tropfen</td><td>120 Tropfen</td></tr>
+        <tr><th scope="row">5 ml</th><td>100 Tropfen</td><td>300 Tropfen</td></tr>
+        <tr><th scope="row">10 ml</th><td>200 Tropfen</td><td>600 Tropfen</td></tr>
+        <tr><th scope="row">50 ml</th><td>1.000 Tropfen</td><td>3.000 Tropfen</td></tr>
+        <tr><th scope="row">100 ml</th><td>2.000 Tropfen</td><td>6.000 Tropfen</td></tr>
+      </tbody>
+    </table>
+    <p>Umgekehrt gilt beim Makrotropf-System: 10 Tropfen sind 0,5 ml, 20 Tropfen sind 1 ml.</p>
+    <p class="conv-note">Die Werte gelten für wässrige Infusionslösungen. Bei Medikamenten, die als Tropfen eingenommen werden, ist die Tropfenzahl je Milliliter von Präparat zu Präparat verschieden. Dort gilt die Angabe in der Packungsbeilage.</p>
+  </section>
 
   <!-- Was ist das? -->
   <div class="learn-card" id="learn-card">
