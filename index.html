@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#0d7377">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -880,7 +880,7 @@ if ('serviceWorker' in navigator) {
     });
   });
 
-  // Slider — alle drei
+  // Slider – alle drei
   ['vol', 'time', 'rate'].forEach(id => $(id).addEventListener('input', update));
 
   // Modus-Tabs
@@ -894,14 +894,14 @@ if ('serviceWorker' in navigator) {
     // damit das Szenario beim Wechsel stimmig bleibt.
     const c = compute();
     if (newMode === 'rate' && mode !== 'rate') {
-      // Volumen + Laufzeit werden Inputs — beide Slider behalten ihre Werte
+      // Volumen + Laufzeit werden Inputs – beide Slider behalten ihre Werte
     }
     if (newMode === 'time' && mode !== 'time') {
-      // Tropfenrate wird Input — auf zuletzt errechnete bzw. aktuelle Rate setzen
+      // Tropfenrate wird Input – auf zuletzt errechnete bzw. aktuelle Rate setzen
       $('rate').value = clamp(Math.round(c.rate), 5, 200);
     }
     if (newMode === 'vol' && mode !== 'vol') {
-      // Tropfenrate wird Input — auf zuletzt errechnete bzw. aktuelle Rate setzen
+      // Tropfenrate wird Input – auf zuletzt errechnete bzw. aktuelle Rate setzen
       $('rate').value = clamp(Math.round(c.rate), 5, 200);
     }
     // Beim Verlassen von 'time'-Modus: Laufzeit-Slider auf errechnete Zeit ziehen
@@ -1010,7 +1010,7 @@ if ('serviceWorker' in navigator) {
       resultCtx.textContent = 'in ' + timeLabel(+$('time').value) + ' bei ' + Math.round(c.rate) + ' Tropfen/min · ' + factorLabel;
     }
 
-    // Cadence — nur im Tropfenrate-Modus sinnvoll (übersetzt das Ergebnis in die
+    // Cadence – nur im Tropfenrate-Modus sinnvoll (übersetzt das Ergebnis in die
     // Tropffrequenz am Bett). In Laufzeit-/Volumen-Modus ist die Rate Eingabe,
     // dort wäre die Cadence redundant.
     const gtt = c.rate;
@@ -1032,7 +1032,7 @@ if ('serviceWorker' in navigator) {
     warnSlot.className = (gtt > 100) ? 'warn-note' : '';
     // Tropfen-Animation: Geschwindigkeit = Tropfenrate
     const animMs = Math.max(333, 60000 / Math.max(gtt, 1));
-    // Tropfengröße: Mikro (60/ml) hat real kleinere, feinere Tropfen — Makro große
+    // Tropfengröße: Mikro (60/ml) hat real kleinere, feinere Tropfen – Makro große
     const dropR = (factor === 60) ? 2.2 : 4;
     document.querySelectorAll('.drop').forEach(d => {
       d.style.animationDuration = animMs + 'ms';

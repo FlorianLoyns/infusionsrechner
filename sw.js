@@ -1,4 +1,4 @@
-const CACHE_NAME = 'infusionsrechner-v5';
+const CACHE_NAME = 'infusionsrechner-v6';
 const ASSETS = [
   './',
   './index.html',
